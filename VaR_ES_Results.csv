@@ -1,0 +1,4 @@
+Sample,Confidence_Level,Method,VaR_Standardized_Loss,Expected_Shortfall_Standardized_Loss,Units_Note
+Training,95%,Empirical,1.6513,2.2404,"Standardised-loss units, not rupees or percentage returns."
+Training,99%,GPD-POT,2.6081,3.1965,"Standardised-loss units, not rupees or percentage returns."
+Training,99.5%,GPD-POT,3.0189,3.6027,"Standardised-loss units, not rupees or percentage returns."

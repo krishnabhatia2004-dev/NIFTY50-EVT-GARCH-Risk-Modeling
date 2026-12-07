@@ -1,0 +1,4 @@
+Analysis,Sample,Threshold,Shape_xi,Scale_beta,Exceedances,Sample_size,Notes
+R residual-based POT,Training sample,1.7077,-0.01127,0.60519,128,2855,Standardised downside-loss residuals; threshold selected provisionally from threshold diagnostics.
+R residual-based POT,Full sample,1.760362,0.1684,0.5144,142,8750,Previously reported full-sample estimates; sample size not available in the current record.
+Python raw-return POT,Full historical return sample,-0.033,0.2121,0.01212,188,8750,Separate initial Python analysis on raw daily log returns; not the R residual-based POT model.
