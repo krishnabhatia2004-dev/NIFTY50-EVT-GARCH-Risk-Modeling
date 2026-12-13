@@ -120,7 +120,7 @@ The repository is organised into separate directories for the research report, n
 
 The complete research report contains the detailed methodology, mathematical specifications, estimation results, diagnostic plots, tables, economic interpretation, limitations and references.
 
-**[View the Complete Research Report (PDF)](report/NIFTY_50_EVT_REPORT.pdf)**
+[Download the Full Research Report (PDF)](data/NIFTY_50_EVT_REPORT(1).pdf)
 
 ## 8. Limitations
 
