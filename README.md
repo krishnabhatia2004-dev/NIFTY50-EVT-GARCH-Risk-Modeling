@@ -113,9 +113,9 @@ The repository is organised into separate directories for the research report, n
 - python_initial_evt` – Jupyter notebooks used for analysis.
 - R_VAR_GARCH– R Script
 - R_EVT_risk – Project datasets, where redistribution is permitted.
-- out _of_sample ## out of sample analysis
+- out _of_sample - out of sample analysis
 - results – Relevant plots and diagnostic figures.
-
+## OUT IF RESULTS AND RESULTS  FILES DIRECTLY UPLOADED IN MAIN
 ## 7. Research Report
 
 The complete research report contains the detailed methodology, mathematical specifications, estimation results, diagnostic plots, tables, economic interpretation, limitations and references.
